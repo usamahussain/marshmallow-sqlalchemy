@@ -2,6 +2,8 @@ import re
 from setuptools import setup, find_packages
 
 
+import utils.transport
+import utils.session
 INSTALL_REQUIRES = ("marshmallow>=2.15.2", "SQLAlchemy>=1.2.0")
 EXTRAS_REQUIRE = {
     "tests": ["pytest", "pytest-lazy-fixture"],
